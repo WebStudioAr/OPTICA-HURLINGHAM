@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo — Hurlingham Vision</title>
+  <meta name="description" content="Catálogo de anteojos de sol, receta, polarizados y monturas seleccionadas en Hurlingham Vision. Visión clara, cómoda y con estilo." />
+
+  <!-- Tipografías originales: Cormorant Garamond (titulares) + Inter (texto/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner glass">
+      <a href="index.html" class="brand" aria-label="Hurlingham Vision - inicio">
+        <span class="brand-mark">◇</span>
+        <span class="brand-text">Hurlingham<span class="brand-accent">Vision</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="index.html#beneficios" class="nav-link">Servicios</a>
+        <a href="index.html#galeria" class="nav-link">Lentes</a>
+        <a href="catalogo.html" class="nav-link">Catálogo</a>
+        <a href="index.html#ubicacion" class="nav-link">Ubicación</a>
+        <a href="index.html#contacto" class="nav-link">Contacto</a>
+        <a href="#" class="btn btn-pill btn-solid nav-cta js-wa" data-wa-msg="Hola! Quiero hacer una consulta sobre anteojos.">Contactar</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menú lateral mobile -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mm-glow" aria-hidden="true"></div>
+    <div class="mm-top">
+      <span class="brand-text mm-brand">Hurlingham<span class="brand-accent">Vision</span></span>
+      <button class="mobile-close" id="mobileClose" aria-label="Cerrar menú">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <span class="mm-eyebrow">Menú</span>
+    <nav class="mobile-nav">
+      <a href="index.html#beneficios" class="m-link"><span>Servicios</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+      <a href="index.html#galeria" class="m-link"><span>Lentes</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+      <a href="catalogo.html" class="m-link"><span>Catálogo</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+      <a href="index.html#ubicacion" class="m-link"><span>Ubicación</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+      <a href="index.html#contacto" class="m-link"><span>Contacto</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a>
+    </nav>
+    <a href="#" class="btn btn-pill btn-solid m-cta js-wa" data-wa-msg="Hola! Quiero hacer una consulta sobre anteojos.">Escribinos por WhatsApp</a>
+    <p class="mm-foot">Arturo Jauretche 1494 · Hurlingham</p>
+  </aside>
+
+  <main>
+
+    <!-- ============ TOP CATÁLOGO ============ -->
+    <section class="cat-top">
+      <div class="deco-grid" aria-hidden="true"></div>
+      <div class="deco-glow deco-glow--3" aria-hidden="true"></div>
+      <div class="cat-top-inner">
+        <span class="eyebrow eyebrow--center">Catálogo</span>
+        <h2 class="section-title">Explorá nuestra <em>selección óptica</em></h2>
+        <p class="cat-lead">Lentes de sol, receta, polarizados y modelos seleccionados para una visión clara, cómoda y con estilo.</p>
+
+        <div class="cat-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" data-search placeholder="Buscar por modelo, categoría o material…" aria-label="Buscar productos" />
+          <button class="cat-search-btn" type="button" data-search-btn>Buscar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LAYOUT CATÁLOGO ============ -->
+    <div class="cat-wrap">
+      <div class="cat-layout">
+
+        <!-- Botón filtros (solo mobile) -->
+        <button class="cat-filters-toggle" type="button" data-filters-toggle aria-expanded="false" aria-controls="catFilters">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+          Filtrar productos
+        </button>
+
+        <!-- Filtros -->
+        <aside class="cat-filters" id="catFilters" aria-label="Filtros de catálogo">
+          <div class="cat-filters-head">
+            <h3>Filtros</h3>
+            <button class="cat-clear" type="button" data-clear>Limpiar</button>
+          </div>
+
+          <div class="cat-fgroup">
+            <span class="cat-flabel">Categoría</span>
+            <div class="cat-opts">
+              <label class="cat-opt"><input type="checkbox" data-group="cat" value="sol"><span class="cat-dot"></span>Sol</label>
+              <label class="cat-opt"><input type="checkbox" data-group="cat" value="receta"><span class="cat-dot"></span>Receta</label>
+              <label class="cat-opt"><input type="checkbox" data-group="cat" value="polarizados"><span class="cat-dot"></span>Polarizados</label>
+              <label class="cat-opt"><input type="checkbox" data-group="cat" value="pantalla"><span class="cat-dot"></span>Filtro de pantalla</label>
+              <label class="cat-opt"><input type="checkbox" data-group="cat" value="monturas"><span class="cat-dot"></span>Monturas livianas</label>
+            </div>
+          </div>
+
+          <div class="cat-fgroup">
+            <span class="cat-flabel">Material</span>
+            <div class="cat-opts">
+              <label class="cat-opt"><input type="checkbox" data-group="material" value="Acetato"><span class="cat-dot"></span>Acetato</label>
+              <label class="cat-opt"><input type="checkbox" data-group="material" value="Titanio"><span class="cat-dot"></span>Titanio</label>
+              <label class="cat-opt"><input type="checkbox" data-group="material" value="Metal"><span class="cat-dot"></span>Metal</label>
+              <label class="cat-opt"><input type="checkbox" data-group="material" value="Metal / Pasta"><span class="cat-dot"></span>Metal / Pasta</label>
+            </div>
+          </div>
+
+          <div class="cat-fgroup">
+            <span class="cat-flabel">Forma</span>
+            <div class="cat-opts">
+              <label class="cat-opt"><input type="checkbox" data-group="shape" value="Redonda"><span class="cat-dot"></span>Redonda</label>
+              <label class="cat-opt"><input type="checkbox" data-group="shape" value="Cuadrada"><span class="cat-dot"></span>Cuadrada</label>
+              <label class="cat-opt"><input type="checkbox" data-group="shape" value="Oversize"><span class="cat-dot"></span>Oversize</label>
+              <label class="cat-opt"><input type="checkbox" data-group="shape" value="Aviador"><span class="cat-dot"></span>Aviador</label>
+            </div>
+          </div>
+
+          <div class="cat-fgroup">
+            <span class="cat-flabel">Color</span>
+            <div class="cat-opts">
+              <label class="cat-opt"><input type="checkbox" data-group="color" value="Negro"><span class="cat-dot"></span>Negro</label>
+              <label class="cat-opt"><input type="checkbox" data-group="color" value="Transparente"><span class="cat-dot"></span>Transparente</label>
+              <label class="cat-opt"><input type="checkbox" data-group="color" value="Azul"><span class="cat-dot"></span>Azul</label>
+              <label class="cat-opt"><input type="checkbox" data-group="color" value="Carey"><span class="cat-dot"></span>Carey</label>
+              <label class="cat-opt"><input type="checkbox" data-group="color" value="Rosa"><span class="cat-dot"></span>Rosa</label>
+            </div>
+          </div>
+
+          <div class="cat-fgroup">
+            <span class="cat-flabel">Precio</span>
+            <div class="cat-opts">
+              <label class="cat-opt"><input type="checkbox" data-group="price" value="t1"><span class="cat-dot"></span>Hasta $150.000</label>
+              <label class="cat-opt"><input type="checkbox" data-group="price" value="t2"><span class="cat-dot"></span>$150.000 a $300.000</label>
+              <label class="cat-opt"><input type="checkbox" data-group="price" value="t3"><span class="cat-dot"></span>Más de $300.000</label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Grilla + paginación -->
+        <div class="cat-main">
+          <div class="cat-toolbar">
+            <span class="cat-count" data-count></span>
+          </div>
+          <div class="cat-grid" data-grid></div>
+          <nav class="cat-pagination" data-pagination aria-label="Paginación"></nav>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============ EXPANDABLE SCREEN (detalle de lente) ============ -->
+  <div class="lens-modal" id="lensModal" role="dialog" aria-modal="true" aria-labelledby="lensModalTitle" aria-hidden="true">
+    <div class="lens-modal-scrim" data-lens-close></div>
+    <div class="lens-card" role="document">
+      <div class="lens-card-bg" aria-hidden="true"></div>
+      <button class="lens-close" type="button" aria-label="Cerrar" data-lens-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <button class="lens-nav lens-nav--prev" type="button" aria-label="Modelo anterior" data-lens-prev>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="lens-nav lens-nav--next" type="button" aria-label="Modelo siguiente" data-lens-next>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+      <div class="lens-card-inner">
+        <div class="lens-thumbs" id="lensThumbs" aria-label="Miniaturas del modelo"></div>
+        <div class="lens-media">
+          <span class="lens-frame" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="lens-orb" aria-hidden="true"></span>
+          <span class="lens-glow" aria-hidden="true"></span>
+          <img id="lensImg" src="" alt="" />
+        </div>
+        <div class="lens-info">
+          <span class="lens-cat" id="lensCat"></span>
+          <h3 class="lens-title" id="lensModalTitle"></h3>
+          <span class="lens-rule" aria-hidden="true"></span>
+          <div class="lens-price" id="lensPrice"></div>
+          <p class="lens-desc" id="lensDesc"></p>
+          <div class="lens-chips" id="lensChips"></div>
+          <div class="lens-detblock">
+            <span class="lens-detlabel">Detalles del modelo</span>
+            <div class="lens-details" id="lensDetails"></div>
+          </div>
+          <div class="lens-actions">
+            <a href="#" class="btn-diamond btn-diamond--sm js-wa" id="lensWa" data-wa-msg="Hola! Me interesa este modelo de anteojo.">
+              <span class="bd-facet" aria-hidden="true"></span>
+              <span class="bd-shine" aria-hidden="true"></span>
+              <span class="bd-gem" aria-hidden="true">◇</span>
+              <span class="bd-label">Consultar este modelo</span>
+            </a>
+            <p class="lens-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> Compra 100% segura y garantía oficial</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Zoom de la foto (mobile): agranda la imagen sobre fondo oscuro -->
+    <div class="lens-zoom" id="lensZoom" aria-hidden="true">
+      <button class="lens-zoom-close" type="button" data-zoom-close aria-label="Cerrar zoom">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="lens-zoom-stage" id="lensZoomStage">
+        <div class="lens-zoom-card"><img id="lensZoomImg" src="" alt="" /></div>
+      </div>
+      <div class="lens-zoom-thumbs lens-thumbs" id="lensZoomThumbs" aria-label="Otras imágenes del producto"></div>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer" id="contacto">
+    <div class="footer-topline"></div>
+    <div class="footer-grid">
+      <div class="f-col f-brand">
+        <span class="brand-text footer-brand">Hurlingham<span class="brand-accent">Vision</span></span>
+        <p>Óptica premium en Hurlingham. Anteojos, cristales y asesoramiento de alta calidad para una visión clara y precisa.</p>
+      </div>
+      <div class="f-col">
+        <h4>Navegación</h4>
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#galeria">Lentes</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="index.html#ubicacion">Ubicación</a>
+      </div>
+      <div class="f-col">
+        <h4>Contacto</h4>
+        <a href="#" class="js-wa" data-wa-msg="Hola! Quiero hacer una consulta.">WhatsApp</a>
+        <p class="f-addr">Arturo Jauretche 1494<br />B1686 Hurlingham, Buenos Aires</p>
+      </div>
+      <div class="f-col">
+        <h4>Seguinos</h4>
+        <div class="f-social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Hurlingham Vision. Todos los derechos reservados.</span>
+      <span class="footer-ws">Hecho con <strong>WebStudio</strong></span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="#" class="wa-float js-wa" data-wa-msg="Hola! Quiero hacer una consulta sobre anteojos." aria-label="Escribinos por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.5c0 2.4.7 4.7 1.9 6.7L3 29l7-1.8c1.9 1 4 1.6 6 1.6 7 0 12.5-5.5 12.5-12.5S23 3 16 3zm0 22.7c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4a10 10 0 0 1-1.6-5.4C5.6 9.9 10.2 5.3 16 5.3s10.4 4.6 10.4 10.2S21.8 25.7 16 25.7zm5.7-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-.9 1.2-.3.2-.6.1c-1.7-.8-2.8-1.5-3.9-3.4-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.3 2.2-1.3 3.7.2 2.2 1.6 4.3 3.6 5.9 2.8 2.2 4.7 2.4 5.7 2.3.6 0 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+  <script src="catalogo.js"></script>
+</body>
+</html>
